@@ -1,3 +1,9 @@
+qt6-declarative (6.12.0+dfsg-0deepin1) unstable; urgency=medium
+
+  * Mark the riscv64 std::_Sp_counted_ptr_inplace typeinfos optional
+
+ -- lichenggang <lichenggang@uniontech.com>  Wed, 09 Dec 2026 00:32:50 +0800
+
 qt6-declarative (6.12.0+dfsg-0deepin0) unstable; urgency=medium
 
   * Cleanroom rebuild against Qt 6.12.0 upstream tarball
