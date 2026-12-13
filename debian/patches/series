@@ -16,3 +16,5 @@ fix-QSvgFontEngine-glyphIndex-signature.patch
 Avoid-QQuickWindowImpl-space-leak.patch
 CVE-2026-121815_qv4-fix-js-stack-overflow-when-parsing-json.patch
 CVE-2026-123706_fix-buffer-size-mismatch-in-rare-fallback-path-in-qt-quick-s.patch
+CVE-2026-108081_limit-individual-glyph-sizes-in-distance-field-cache.patch
+CVE-2026-108081_glyph-cache-resize-workaround-fix-potential-crash.patch
