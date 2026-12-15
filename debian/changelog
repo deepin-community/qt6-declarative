@@ -1,3 +1,9 @@
+qt6-declarative (6.12.0+dfsg-0deepin2) unstable; urgency=medium
+
+  * Bump version to 6.12.0+dfsg-0deepin2
+
+ -- pengfeixx <63588879+pengfeixx@users.noreply.github.com>  Tue, 15 Dec 2026 11:17:27 +0800
+
 qt6-declarative (6.12.0+dfsg-0deepin1) unstable; urgency=medium
 
   * Mark the riscv64 std::_Sp_counted_ptr_inplace typeinfos optional
@@ -10,4 +16,3 @@ qt6-declarative (6.12.0+dfsg-0deepin0) unstable; urgency=medium
     (reproduce per qt6.12-build/docs/Qt6.12净室打包记录.md).
 
  -- Qt 6.12 Cleanroom <root@localhost>  Mon, 19 Oct 2026 12:00:00 +0800
-
